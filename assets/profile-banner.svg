@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276" role="img" aria-labelledby="title description">
+  <title id="title">Sanjan Kumar · Aspiring DevOps Engineer</title>
+  <desc id="description">Karnataka, India. A dark green banner with a line drawing connecting code, a container, and a cloud.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#17231d"/>
+      <stop offset=".53" stop-color="#101914"/>
+      <stop offset="1" stop-color="#0d1611"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#346746" stop-opacity=".64"/>
+      <stop offset="1" stop-color="#346746" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b2ebc3" opacity=".16"/>
+    </pattern>
+    <linearGradient id="dot-fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".27" stop-color="white" stop-opacity=".8"/>
+      <stop offset=".88" stop-color="white" stop-opacity=".8"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="276" rx="22"/></clipPath>
+    <mask id="dot-mask"><rect x="540" y="0" width="418" height="276" fill="url(#dot-fade)"/></mask>
+    <clipPath id="reveal">
+      <rect class="typing" x="-1" y="-2" width="420" height="46"/>
+    </clipPath>
+    <style>
+      @keyframes reveal-role {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .typing {
+          transform-box: fill-box;
+          transform-origin: left center;
+          animation: reveal-role 1.05s steps(24, end) .15s both;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="276" fill="url(#background)"/>
+    <ellipse cx="792" cy="123" rx="240" ry="212" fill="url(#glow)"/>
+    <rect x="540" width="418" height="276" fill="url(#dots)" mask="url(#dot-mask)"/>
+
+    <g font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace">
+      <path d="M57 70h16" fill="none" stroke="#96e6ac" stroke-width="2" stroke-linecap="round"/>
+      <text x="86" y="76" fill="#b8cdbe" font-size="17" letter-spacing="2">KARNATAKA, INDIA</text>
+    </g>
+    <text x="54" y="149" fill="#f1f6f1" font-family="Inter, 'Segoe UI', sans-serif" font-size="72" font-weight="700" letter-spacing="-2.75">Sanjan Kumar</text>
+    <g transform="translate(57,174)" clip-path="url(#reveal)">
+      <text x="0" y="29" fill="#a1efb5" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="28" textLength="410" lengthAdjust="spacingAndGlyphs">Aspiring DevOps Engineer</text>
+    </g>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M569 111h34m74 0h24a18 18 0 0 1 18 18v29m72 22h18a18 18 0 0 0 18-18v-33a18 18 0 0 1 18-18m69 0h24" stroke="#68b282" stroke-width="1.6"/>
+      <path d="M640 75V49h54m59 167v20h59m66-161V48h45" stroke="#49755a" stroke-width="1.2" stroke-dasharray="3 5"/>
+      <circle cx="573" cy="111" r="3" fill="#91daa7"/>
+      <circle cx="938" cy="111" r="3" fill="#91daa7"/>
+      <circle cx="695" cy="49" r="2.5" fill="#709d7d"/>
+      <circle cx="812" cy="236" r="2.5" fill="#709d7d"/>
+      <circle cx="923" cy="48" r="2.5" fill="#709d7d"/>
+
+      <rect x="603" y="75" width="74" height="72" rx="17" fill="#15291e" stroke="#518663" stroke-width="1.4"/>
+      <path d="m630 103-8 8 8 8m20-16 8 8-8 8m-7-20-6 24" stroke="#a2e5b5" stroke-width="2.3"/>
+
+      <rect x="717" y="144" width="74" height="72" rx="17" fill="#1a3525" stroke="#74bf8c" stroke-width="1.4"/>
+      <path d="m754 162 16 9v18l-16 9-16-9v-18l16-9Zm-16 9 16 9 16-9m-16 9v18m-8-31 16 9" stroke="#b7f1c7" stroke-width="2.25"/>
+
+      <rect x="842" y="75" width="74" height="72" rx="17" fill="#15291e" stroke="#518663" stroke-width="1.4"/>
+      <path d="M868 123a8.5 8.5 0 0 1-.3-17 11.7 11.7 0 0 1 22.2 2.9 7.1 7.1 0 0 1-.8 14.1H868Z" stroke="#a2e5b5" stroke-width="2.3"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="275" rx="21.5" fill="none" stroke="#344d3e"/>
+</svg>
