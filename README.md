@@ -48,18 +48,6 @@ A responsive real estate front end built with HTML, CSS, and JavaScript. The nex
 
 [DevOps project roadmap](ROADMAP.md)
 
-## GitHub activity
-
-<!-- github-activity:start -->
-**11 contributions** · 7 active days  
-0-day current streak · 2-day longest streak
-
-*Public snapshot · 7 Dec 2025 – 8 Dec 2026*
-<!-- github-activity:end -->
-
-![Public GitHub contribution calendar. Brighter squares indicate days with more contributions.](assets/contributions.svg)
-
-[Live contribution history](https://github.com/SANJAN003?tab=overview)
 
 ## Contact
 
